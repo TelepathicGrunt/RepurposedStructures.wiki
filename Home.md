@@ -5,6 +5,8 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Repurposed Structures** is a mod about taking existing vanilla features and structures and creating new variants or modifications to them! Originally, some of the structures and features in this mod was actually made for my <a style="font-size: 14px; color: #3366ff;" href="https://www.curseforge.com/minecraft/mc-mods/ultra-amplified-mod">Ultra Amplified Dimension</a> mod. but then I realized these features and structures would look great in the Overworld as well so I decided to take those structures and features and split them into their own mod and continue to add MORE biome variants of vanilla structures! And over time, some other people even help contribute more vanilla styled structures!
 
+&nbsp;
+
 <details>
 <summary><b>Currently, this mod has:</b></summary><blockquote>
 
@@ -49,7 +51,7 @@
 - 6 new Desert Well variations were made for other biomes
 </blockquote></details>
 
-</br>
+&nbsp;
 
 <details>
 <summary><b>Frequently Asked Questions:</b></summary><blockquote>
@@ -91,7 +93,7 @@
   - A: You can but just make sure you respect my license which is LGPL. That means, if you plan on distributing a modified Repurposed Structures jar, you should open source it by making the modified source code visible and licensed under an open source license. But truthfully, if you want to make a change, ask me first or make a PR into my mod as I might actually add it to the base mod itself!
 </blockquote></details>
 
-</br>
+&nbsp;
 
 <details>
 <summary><b>Extra Details about what spawns with this mod!:</b></summary><blockquote>
@@ -931,11 +933,15 @@ The basement has Enchanted Shears, Mooshroom, and a Cow.
 </blockquote></details>
 </blockquote></details>
 
+&nbsp;
+
 &nbsp;&nbsp;&nbsp;&nbsp;If you have trouble finding one of these structures, just start typing *`/locate repur`* into the chat and you should see my structures pop up! For example, typing *`/locate repurposed_structures:stronghold_nether`* will find the closest RS's Nether Stronghold to your location in the Nether dimension. All structures can be found easily from anywhere!
 
 ***
 
 ## **🏠 HOW CAN I CONFIGURE THIS MOD? 🏠**
+
+&nbsp;
 
 <details>
 <summary><b>1.18.2 and newer info:</b></summary><blockquote>
@@ -993,8 +999,7 @@ The mob spawner for all none-nbt based structures can be changed with datapacks 
 
 ***
 
-<details>
-<summary><b>PRE-MADE DATAPACKS</b></summary><blockquote>
+## **🏠 PRE-MADE DATAPACKS 🏠**
 
 &nbsp;&nbsp;&nbsp;&nbsp;Since the overwhelming majority of my structures uses nbt files, template pools, and/or processors, you can override all of this with datapacks! That means you can customize the blocks in those structures with other mod's blocks or add pieces of other mod's villages into RS's villages! If you decide to use the datapack below, download it, go into your world's save folder, and put the zipped folder into the datapack folder. Now when you load the game, the datapack should take effect! (Also, you can share mod-compat datapacks you made to me and I'll add it below after I check it out and like it!)
 
