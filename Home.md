@@ -51,8 +51,6 @@
 - 6 new Desert Well variations were made for other biomes
 </blockquote></details>
 
-&nbsp;
-
 <details>
 <summary><b>Frequently Asked Questions:</b></summary><blockquote>
 
@@ -93,12 +91,10 @@
   - A: You can but just make sure you respect my license which is LGPL. That means, if you plan on distributing a modified Repurposed Structures jar, you should open source it by making the modified source code visible and licensed under an open source license. But truthfully, if you want to make a change, ask me first or make a PR into my mod as I might actually add it to the base mod itself!
 </blockquote></details>
 
-&nbsp;
-
 <details>
 <summary><b>Extra Details about what spawns with this mod!:</b></summary><blockquote>
 
-</br>
+&nbsp;
 
 **Note: all chest loot info can be found in the structure's loot table files. This can be found in the config datapack as it includes all the loot tables as well.**
 
@@ -1044,8 +1040,6 @@ By default, RS will do its best to import modded loot into its structures's loot
 
   - Download link: **<a style="color: #3366ff;" href="https://github.com/TelepathicGrunt/RepurposedStructures/releases/tag/4.0.0">Repurposed_Structures-Translation_Resourcepack</a>**
 </blockquote></details>
-
-&nbsp;
 
 <details>
 <summary><b>**NOTE:**</b></summary><blockquote>
