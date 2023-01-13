@@ -3,7 +3,7 @@
 
 ## **🏠 WHAT IS REPURPOSED STRUCTURES? 🏠**
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Repurposed Structures** is a mod about taking existing vanilla features and structures and creating new variants or modifications to them! Originally, some of the structures and features in this mod was actually made for my <a style="font-size: 14px; color: #3366ff;" href="https://www.curseforge.com/minecraft/mc-mods/ultra-amplified-mod">Ultra Amplified Dimension</a> mod. but then I realized these features and structures would look great in the Overworld as well so I decided to take those structures and features and split them into their own mod and continue to add MORE biome variants of vanilla structures! And over time, some other people even help contribute more vanilla styled structures!
+&nbsp;&nbsp;&nbsp;&nbsp;**Repurposed Structures** is a mod about taking existing vanilla features and structures and creating new variants or modifications to them! Originally, some of the structures and features in this mod was actually made for my <a style="font-size: 14px; color: #3366ff;" href="https://www.curseforge.com/minecraft/mc-mods/ultra-amplified-mod">Ultra Amplified Dimension</a> mod. But then I realized these features and structures would look great in the Overworld as well so I decided to take those structures and features and split them into their own mod and continue to add MORE biome variants of vanilla structures! And over time, some other people even help contribute more vanilla styled structures!
 
 &nbsp;
 
