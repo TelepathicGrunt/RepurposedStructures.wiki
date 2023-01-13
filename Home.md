@@ -5,10 +5,12 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Repurposed Structures** is a mod about taking existing vanilla features and structures and creating new variants or modifications to them! Originally, some of the structures and features in this mod was actually made for my <a style="font-size: 14px; color: #3366ff;" href="https://www.curseforge.com/minecraft/mc-mods/ultra-amplified-mod">Ultra Amplified Dimension</a> mod. But then I realized these features and structures would look great in the Overworld as well so I decided to take those structures and features and split them into their own mod and continue to add MORE biome variants of vanilla structures! And over time, some other people even help contribute more vanilla styled structures!
 
-&nbsp;
-
 <details>
-<summary><b>Currently, this mod has:</b></summary><blockquote>
+<summary>
+
+### **Currently, this mod has:**
+
+</summary><blockquote>
 
 - A Jungle Fortresses!
 
@@ -52,7 +54,11 @@
 </blockquote></details>
 
 <details>
-<summary><b>Frequently Asked Questions:</b></summary><blockquote>
+<summary>
+
+### **Frequently Asked Questions:**
+
+</summary><blockquote>
 
 - **Q: Can this mod work serverside and let vanilla clients connect?**
 
@@ -92,7 +98,11 @@
 </blockquote></details>
 
 <details>
-<summary><b>Extra Details about what spawns with this mod!:</b></summary><blockquote>
+<summary>
+
+### **Extra Details about what spawns with this mod!:**
+
+</summary><blockquote>
 
 &nbsp;
 
@@ -931,26 +941,26 @@ The basement has Enchanted Shears, Mooshroom, and a Cow.
 </blockquote></details>
 </blockquote></details>
 
-&nbsp;
-
 &nbsp;&nbsp;&nbsp;&nbsp;If you have trouble finding one of these structures, just start typing *`/locate repur`* into the chat and you should see my structures pop up! For example, typing *`/locate repurposed_structures:stronghold_nether`* will find the closest RS's Nether Stronghold to your location in the Nether dimension. All structures can be found easily from anywhere!
 
 ***
 
 ## **🏠 HOW CAN I CONFIGURE THIS MOD? 🏠**
 
-&nbsp;
-
 <details>
-<summary><b>1.18.2 and newer info:</b></summary><blockquote>
+<summary><b>
+
+### 1.18.2 and newer info:
+
+</b></summary><blockquote>
 
 &nbsp;
 
 &nbsp;&nbsp;&nbsp;&nbsp;**As of 1.18.2 and newer, most of Repurposed Structures can be changed by datapack now. Including turning off or on structures or changing spawnrates. Click the below link to get an example datapack to edit and some pointers for what to edit to turn off structures. There's a huge amount of stuff you can change by datapack though such as changing what height RS Mineshafts spawn at or how large RS villages are and much more that was not configurable in 1.18.1 and below. Enjoy!**
 
-### &nbsp;&nbsp;&nbsp;&nbsp;**CONFIG DATAPACK:**
-
 &nbsp;&nbsp;&nbsp;&nbsp;**<a style="font-size: 24px; color: #3366ff;" href="https://github.com/TelepathicGrunt/RepurposedStructures/releases/tag/4.0.0">Click here to go to config datapack download page</a>**
+
+&nbsp;
 
 *Note: Be sure to read the instructions in the above link's page to make it easier to know what to edit*
 
@@ -963,10 +973,12 @@ By default, RS will do its best to import modded loot into its structures's loot
 &nbsp;&nbsp;&nbsp;&nbsp;To help you with this cool pool_additions feature, this 18 minute tutorial should help walk you through creating a building, saving it, and adding it to RS's structures with a datapack! **<a class="anchor-3Z-8Bb anchorUnderlineOnHover-2ESHQB" style="color: #3366ff;" tabindex="0" title="https://youtu.be/kzRQrQqlYjw" role="button" href="https://youtu.be/kzRQrQqlYjw" target="_blank" rel="noopener noreferrer">https://youtu.be/kzRQrQqlYjw</a>**
 </blockquote></details>
 
-&nbsp;
-
 <details>
-<summary><b>1.18.1 and older info:</b></summary><blockquote>
+<summary><b>
+
+### 1.18.1 and older info:
+
+</b></summary><blockquote>
 
 &nbsp;
 
@@ -987,8 +999,6 @@ By default, RS will do its best to import modded loot into its structures's loot
 &nbsp;&nbsp;&nbsp;&nbsp;To help you with this cool pool_additions feature, this 18 minute tutorial should help walk you through creating a building, saving it, and adding it to RS's structures with a datapack! **<a class="anchor-3Z-8Bb anchorUnderlineOnHover-2ESHQB" tabindex="0" title="https://youtu.be/kzRQrQqlYjw" role="button" href="https://youtu.be/kzRQrQqlYjw" target="_blank" rel="noopener noreferrer">https://youtu.be/kzRQrQqlYjw</a>**
 </blockquote></details>
 
-&nbsp;
-
 **If you get stuck or confused on how to configure something, just ask and I'll try and help out!**
 
 ***
@@ -999,10 +1009,12 @@ By default, RS will do its best to import modded loot into its structures's loot
 
 &nbsp;&nbsp;&nbsp;&nbsp;Also, You can download datapacks from the CurseForge launcher but it will put the datapack into the resourcepack folder. You'll have to move the datapack out of that folder into your worlds themselves or you can use global datapack mods. For example, Global Data &amp; Resourcespacks mod will read the resourcepack folder for datapacks automatically and apply them for you: **<a style="color: #3366ff;" href="https://www.curseforge.com/minecraft/mc-mods/drp-global-datapack" rel="nofollow">https://www.curseforge.com/minecraft/mc-mods/drp-global-datapack</a>**
 
-&nbsp;
-
 <details>
-<summary><b>Datapacks made:</b></summary><blockquote>
+<summary>
+
+### **Datapacks made:**
+
+</summary><blockquote>
 
 - **<a style="color: #3366ff;" href="https://www.curseforge.com/minecraft/texture-packs/search?category=&amp;search=repurposed+structures">Mod Compatibility Datapacks</a>**
 
@@ -1042,7 +1054,7 @@ By default, RS will do its best to import modded loot into its structures's loot
 </blockquote></details>
 
 <details>
-<summary><b>**NOTE:**</b></summary><blockquote>
+<summary><b>*NOTE:</b></summary><blockquote>
  Do not unzip and try to merge these datapack files together into one massive datapack! Just put them into your datapack folder separately. They rely on the pool_additions folder which adds their pieces to my structure's collection of pieces to spawn. Merging them may overwrite one datapack's pool_addition file which will cause that datapack's pieces to not spawn in my structures.
 </blockquote></details>
 
