@@ -97,7 +97,7 @@
 <details>
 <summary>
 
-### **Extra Details about what spawns with this mod!:**
+### **Details on all RS structures:**
 
 </summary><blockquote>
 
