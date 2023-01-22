@@ -7,6 +7,22 @@
 <details>
 <summary>
 
+### **Current official download sources:**
+
+</summary><blockquote>
+
+- **[https://www.curseforge.com/minecraft/mc-mods/repurposed-structures](https://www.curseforge.com/minecraft/mc-mods/repurposed-structures)**
+
+- **[https://www.curseforge.com/minecraft/mc-mods/repurposed-structures-fabric](https://www.curseforge.com/minecraft/mc-mods/repurposed-structures-fabric)**
+
+- **[https://modrinth.com/mod/repurposed-structures-forge](https://modrinth.com/mod/repurposed-structures-forge)**
+
+- **[https://modrinth.com/mod/repurposed-structures-fabric](https://modrinth.com/mod/repurposed-structures-fabric)**
+</blockquote></details>
+
+<details>
+<summary>
+
 ### **Currently, this mod has:**
 
 </summary><blockquote>
