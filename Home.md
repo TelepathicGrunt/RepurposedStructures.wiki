@@ -119,8 +119,6 @@
 
 </summary><blockquote>
 
-&nbsp;
-
 **Note: all chest loot info can be found in the structure's loot table files. This can be found in the config datapack as it includes all the loot tables as well.**
 
 **If you are given the Luck status effect from another mod or datapack, you can sometimes find unique and cool banners in all of RS's Chests and Shulker Boxes in structures! There are over 100+ banners so have fun collecting! Some are recolors of the same pattern to help give you more options if you like a pattern but wanted a different color.**
@@ -969,8 +967,6 @@ The basement has Enchanted Shears, Mooshroom, and a Cow.
 
 </b></summary><blockquote>
 
-&nbsp;
-
 &nbsp;&nbsp;&nbsp;&nbsp;**As of 1.18.2 and newer, most of Repurposed Structures can be changed by datapack now. Including turning off or on structures or changing spawnrates. Click the below link to get an example datapack to edit and some pointers for what to edit to turn off structures. There's a huge amount of stuff you can change by datapack though such as changing what height RS Mineshafts spawn at or how large RS villages are and much more that was not configurable in 1.18.1 and below. Enjoy!**
 
 &nbsp;&nbsp;&nbsp;&nbsp;**<a style="font-size: 24px; color: #3366ff;" href="https://github.com/TelepathicGrunt/RepurposedStructures/releases/tag/4.0.0">Click here to go to config datapack download page</a>**
@@ -995,8 +991,6 @@ By default, RS will do its best to import modded loot into its structures's loot
 
 </b></summary><blockquote>
 
-&nbsp;
-
 &nbsp;&nbsp;&nbsp;&nbsp;**To reach this mod's config file, go into the config folder that is above the mods folder and go into the repurposed_structures-forge folder to change the configs. The config is split up into many files for better organization and ease of editing. Then exit/restart Minecraft for all changes to take effect. Do note that the config will affect all worlds so keep that in mind**
 
 &nbsp;&nbsp;&nbsp;&nbsp;Right now, there are lots of config options. The big one that you may be interested in is the spawnrate config for every structure and yes, you can even fully turn off the structures too. The config comments will help walk you through on how to adjust the rates. Furthermore, you can even blacklist dimensions or biomes as well! For some structures, you can change the maximum and minimum y value that they can start their generation at and far more! Check out the config for everything you can do!
@@ -1013,6 +1007,7 @@ By default, RS will do its best to import modded loot into its structures's loot
 
 &nbsp;&nbsp;&nbsp;&nbsp;To help you with this cool pool_additions feature, this 18 minute tutorial should help walk you through creating a building, saving it, and adding it to RS's structures with a datapack! **<a class="anchor-3Z-8Bb anchorUnderlineOnHover-2ESHQB" tabindex="0" title="https://youtu.be/kzRQrQqlYjw" role="button" href="https://youtu.be/kzRQrQqlYjw" target="_blank" rel="noopener noreferrer">https://youtu.be/kzRQrQqlYjw</a>**
 </blockquote></details>
+&nbsp;
 
 **If you get stuck or confused on how to configure something, just ask and I'll try and help out!**
 
