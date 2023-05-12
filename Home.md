@@ -6,6 +6,12 @@
 
 Be sure to check the sidebar for more info such as how to configure this mod or what mod compatibility datapacks exist!
 
+*   [Configurability wiki page](https://github.com/TelepathicGrunt/RepurposedStructures/wiki/How-to-configure-this-mod)
+
+*   [Pre-made Datapacks wiki page](https://github.com/TelepathicGrunt/RepurposedStructures/wiki/Pre-made-Datapacks-(Mod-compat-and-more))
+
+*   [Structure Info wiki page](https://github.com/TelepathicGrunt/RepurposedStructures/wiki/Details-on-all-RS-structures)
+
 <details>
 <summary>
 
