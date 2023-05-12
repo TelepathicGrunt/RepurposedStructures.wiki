@@ -7,7 +7,7 @@
 
 </b></summary><blockquote>
 
-&nbsp;&nbsp;&nbsp;&nbsp;**As of 1.18.2 and newer, most of Repurposed Structures can be changed by datapack now. Including turning off or on structures or changing spawnrates. Click the below link to get an example datapack to edit and some pointers for what to edit to turn off structures. There's a huge amount of stuff you can change by datapack though such as changing what height RS Mineshafts spawn at or how large RS villages are and much more that was not configurable in 1.18.1 and below. Enjoy!**
+&nbsp;&nbsp;&nbsp;&nbsp;**As of 1.18.2 and newer, most of Repurposed Structures can be changed by datapack now. Including turning off or on structures or changing spawnrates. Click the below link to get an example datapack to edit and some instructions for what to edit to turn off structures. There's a huge amount of stuff you can change by datapack though such as changing what height RS Mineshafts spawn at or how large RS villages are and much more that was not configurable in 1.18.1 and below. Enjoy!**
 
 &nbsp;&nbsp;&nbsp;&nbsp;**<a style="font-size: 24px; color: #3366ff;" href="https://github.com/TelepathicGrunt/RepurposedStructures/releases/tag/4.0.0">Click here to go to config datapack download page</a>**
 
@@ -47,6 +47,50 @@ By default, RS will do its best to import modded loot into its structures's loot
 
 &nbsp;&nbsp;&nbsp;&nbsp;To help you with this cool pool_additions feature, this 18 minute tutorial should help walk you through creating a building, saving it, and adding it to RS's structures with a datapack! **<a class="anchor-3Z-8Bb anchorUnderlineOnHover-2ESHQB" tabindex="0" title="https://youtu.be/kzRQrQqlYjw" role="button" href="https://youtu.be/kzRQrQqlYjw" target="_blank" rel="noopener noreferrer">https://youtu.be/kzRQrQqlYjw</a>**
 </blockquote></details>
+
+<details>
+<summary><b>
+
+### Extra tips and tricks for editing structures:
+
+</b></summary><blockquote>
+
+* Swapping blocks for structures:
+
+  * To swap blocks in structures easily, I would recommend editing the Processor List files for the structures as these files runs for every block in a structure and can switch out blocks for another. You can find the list of processor files to edit here: https://github.com/TelepathicGrunt/RepurposedStructures/tree/1.19.0-Forge/src/main/resources/data/repurposed_structures/worldgen/processor_list
+
+  * To see what processor file a piece is using, go into the Template Pools for the structure and there is a line called "processors" that points to a processor List file to use. You can override these Template Pool files if you need to make it point to a certain processor: https://github.com/TelepathicGrunt/RepurposedStructures/blob/969e43f93595591c78d2db2d2aa465d6bcf8b2ce/src/main/resources/data/repurposed_structures/worldgen/template_pool/igloos/grassy/bottom.json#L9
+
+  * For actually editing the Processor File, I would recommend adding `random_replace_with_properties_processor` processors to the end of the Processor Lists. The below is an example usage of that processor. It takes an input block to detect and will swap it with the output block while preserving the block's blockstate. So this can swap out stairs with another stairs block and have the stairs face the correct way. Set the probability to 1 if you want to swap all of the input block with the output block.
+    ```JSON
+    {
+      "input_block": "minecraft:dirt",
+      "output_block": "minecraft:stone",
+      "probability": 0.7,
+      "processor_type": "repurposed_structures:random_replace_with_properties_processor"
+    }
+    ```
+
+  * If you want to use other kinds of processors like ones from vanilla, check out this site that can help you format and use the processor correctly before adding it to the datapack. Be sure to change the green button to the MC version you are on. https://misode.github.io/worldgen/processor-list/
+
+* Changing design of structures:
+
+  * Changing design of structures can be tricky but doable. I would recommend both [Command Structures](https://www.curseforge.com/minecraft/mc-mods/commandstructures) and [Structure Void Toggle](https://www.curseforge.com/minecraft/mc-mods/structure-void-toggle) mod to help make editing structure pieces easier. With Command Structures mod, use the /spawnpieces command to spawn all the structure pieces you want in a grid. It will setup the Structure Blocks and preserve Structure Void for you. Structure Void Toggle mod's backtick key can be used to make Structure Void Block not have a hitbox so you can place and break blocks more easily.
+
+  * This short video will demonstrate how Structure Blocks work for saving and loading a structure piece. This will help you know how to save the structure piece after you are done editing it and where to find the newly saved file. https://www.youtube.com/watch?v=umhuRXinD3o
+
+  * Structure Void block is used to mark a location of a structure piece where it should not replace terrain or exiting blocks in the world when it spawns the structure. This means that ideally, you'll want to place Structure Void around the outside of a building while leaving Air inside the building. This makes the building mesh better with the surrounding terrain while preventing terrain from being placed inside the building.
+
+* Injecting new pieces into structures automatically:
+
+  * If you are looking to add new buildings to my villages and other structures, you'll want to check out this video! Repurposed Structures added a pool_additions feature for datapacks to merge pool files together that is used for jigsaw structure generation. The video is an 18 minute tutorial and should help walk you through creating a building, saving it, and adding it to RS's structures with a datapack! https://youtu.be/kzRQrQqlYjw
+
+  * Important note is the piece needs to have it Jigsaw Block setup correctly for it to be spawned. (Exception is Mansion, Monuments, and single piece structures as these do not need Jigsaw Blocks) If your piece does need a Jigsaw Block to spawn, use a Structure Block to spawn one of RS's piece from the Template Pool you are trying to add to in order to see how that piece's Jigsaw Blocks are setup.
+
+  * Another note, for Villages especially, make sure the new piece you add is not too large as it might not spawn otherwise, For Villages, the roads have a bounding box that reserves an area next to them for the houses to spawn in. If the newly injected house piece would be too large that it goes beyond the road's bounding box, the new house will not spawn.
+
+</blockquote></details>
+
 &nbsp;
 
 **If you get stuck or confused on how to configure something, just ask and I'll try and help out!**
