@@ -105,7 +105,7 @@ Be sure to check the sidebar for more info such as how to configure this mod or 
   
 - **Q: The advancements are annoying! I want to turn them off!**
 
-<p>A: There are datapacks to turn off the advancements. <a style="color: #3366ff;" href="https://github.com/TelepathicGrunt/RepurposedStructures/releases/tag/3.0.0">Click here for the datapack</a> to use to make all RS advancements disabled. You can delete the files of the structures you do want advancements for from that datapack.
+  - A: There are datapacks to turn off the advancements. <a style="color: #3366ff;" href="https://github.com/TelepathicGrunt/RepurposedStructures/releases/tag/3.0.0">Click here for the datapack</a> to use to make all RS advancements disabled. You can delete the files of the structures you do want advancements for from that datapack.
 
 - **Q: How can I change the language that this mod uses?**
 
