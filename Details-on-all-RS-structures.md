@@ -298,7 +298,7 @@ If you are given the Luck status effect from another mod or datapack, you can so
 <details>
 <summary><b>
 
-### Mansions
+### Mansion Variants
 
 </b></summary><blockquote>
 
