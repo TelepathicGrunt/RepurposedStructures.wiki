@@ -7,21 +7,18 @@
 
 </b></summary><blockquote>
 
-&nbsp;&nbsp;&nbsp;&nbsp;**As of 1.18.2 and newer, most of Repurposed Structures can be changed by datapack now. Including turning off or on structures or changing spawnrates. Click the below link to get an example datapack to edit and some instructions for what to edit to turn off structures. There's a huge amount of stuff you can change by datapack though such as changing what height RS Mineshafts spawn at or how large RS villages are and much more that was not configurable in 1.18.1 and below. Enjoy!**
+&nbsp;&nbsp;&nbsp;&nbsp;**As of 1.18.2 and newer, most of Repurposed Structures can be changed by datapack now. Including turning off or on structures or changing spawnrates. Click the below link to get an example datapack to edit and some instructions for what to edit to do stuff like turn off structures. There's a huge amount of stuff you can change by datapack that used to not be configurable in 1.18.1 and below. Enjoy!**
 
 &nbsp;&nbsp;&nbsp;&nbsp;**<a style="font-size: 24px; color: #3366ff;" href="https://github.com/TelepathicGrunt/RepurposedStructures/releases/tag/4.0.0">Click here to go to config datapack download page</a>**
 
 &nbsp;
 
-*Note: Be sure to read the instructions in the above link's page to make it easier to know what to edit*
+**Note:** Be sure to read the instructions in the above link's page to make it easier to know what to edit.
 
 By default, RS will do its best to import modded loot into its structures's loot. If this is not desired behavior, you can disable this in the normal RS config file in config folder above mods folder.
 
-&nbsp;&nbsp;&nbsp;&nbsp;Furthermore, you can make datapacks to modify or change how RS structures look! Here's a flat world of all the pieces of my structures. Use this to make editing and overriding structure pieces easier with datapacks: <span style="color: #3366ff;"><a style="color: #3366ff;" href="https://github.com/TelepathicGrunt/RepurposedStructures/releases/tag/1.0.0">Repurposed Structures - pieces world (click here)</a>**
+See the **Tips and Tricks section** farther down for how to edit the structures themselves in the easiest way possible. 
 
-&nbsp;&nbsp;&nbsp;&nbsp;For the expert datapackers, there's actually a hidden neat way to add new pieces to any Jigsaw Structure without overriding their pool file! (Villages, outposts, all of RS's structures minus mansions, etc) For example, instead of overriding `data\repurposed_structures\worldgen\template_pool\village\birch\houses.json` to add new houses to my Birch Village, replace `worldgen\template` in the datapack with `pool_additions` and have the template pool file only have the entries you want merged into the main pool file. Repurposed Structures will detect these files from ALL datapacks and merge the pool_additions pool entries into the actual template pool file that the path points to. Yes, Repurposed Structures will read all pool_additions files from all datapacks that even have the same path so that the datapacks do not override each other's pool_additions! Neat stuff! And it works with other pools too! Just make sure the piece you are adding has a Jigsaw Block with the right name so the actual structure can connect and spawn the piece.
-
-&nbsp;&nbsp;&nbsp;&nbsp;To help you with this cool pool_additions feature, this 18 minute tutorial should help walk you through creating a building, saving it, and adding it to RS's structures with a datapack! **<a class="anchor-3Z-8Bb anchorUnderlineOnHover-2ESHQB" style="color: #3366ff;" tabindex="0" title="https://youtu.be/kzRQrQqlYjw" role="button" href="https://youtu.be/kzRQrQqlYjw" target="_blank" rel="noopener noreferrer">https://youtu.be/kzRQrQqlYjw</a>**
 </blockquote></details>
 
 <details>
@@ -77,6 +74,8 @@ By default, RS will do its best to import modded loot into its structures's loot
 
   * Changing design of structures can be tricky but doable. I would recommend both [Command Structures](https://www.curseforge.com/minecraft/mc-mods/commandstructures) and [Structure Void Toggle](https://www.curseforge.com/minecraft/mc-mods/structure-void-toggle) mod to help make editing structure pieces easier. With Command Structures mod, use the /spawnpieces command to spawn all the structure pieces you want in a grid. It will setup the Structure Blocks and preserve Structure Void for you. Structure Void Toggle mod's backtick key can be used to make Structure Void Block not have a hitbox so you can place and break blocks more easily.
 
+  * If you don't want to use Command Structures mod to generate the pieces, you can download this world of all RS pieces instead: https://github.com/TelepathicGrunt/RepurposedStructures/releases/tag/1.0.0
+
   * This short video will demonstrate how Structure Blocks work for saving and loading a structure piece. This will help you know how to save the structure piece after you are done editing it and where to find the newly saved file. https://www.youtube.com/watch?v=umhuRXinD3o
 
   * Structure Void block is used to mark a location of a structure piece where it should not replace terrain or exiting blocks in the world when it spawns the structure. This means that ideally, you'll want to place Structure Void around the outside of a building while leaving Air inside the building. This makes the building mesh better with the surrounding terrain while preventing terrain from being placed inside the building.
@@ -84,6 +83,8 @@ By default, RS will do its best to import modded loot into its structures's loot
 * Injecting new pieces into structures automatically:
 
   * If you are looking to add new buildings to my villages and other structures, you'll want to check out this video! Repurposed Structures added a pool_additions feature for datapacks to merge pool files together that is used for jigsaw structure generation. The video is an 18 minute tutorial and should help walk you through creating a building, saving it, and adding it to RS's structures with a datapack! https://youtu.be/kzRQrQqlYjw
+
+  * For example, instead of overriding `data\repurposed_structures\worldgen\template_pool\village\birch\houses.json` to add new houses to my Birch Village, replace `worldgen\template` in the datapack with `pool_additions` and have the template pool file only have the entries you want merged into the main pool file. Repurposed Structures will detect these files from ALL datapacks and merge the pool_additions pool entries into the actual template pool file that the path points to. Yes, Repurposed Structures will read all pool_additions files from all datapacks that even have the same path so that the datapacks do not override each other's pool_additions! Neat stuff! And it works with other pools too! Just make sure the piece you are adding has a Jigsaw Block with the right name so the actual structure can connect and spawn the piece.
 
   * Important note is the piece needs to have it Jigsaw Block setup correctly for it to be spawned. (Exception is Mansion, Monuments, and single piece structures as these do not need Jigsaw Blocks) If your piece does need a Jigsaw Block to spawn, use a Structure Block to spawn one of RS's piece from the Template Pool you are trying to add to in order to see how that piece's Jigsaw Blocks are setup.
 
