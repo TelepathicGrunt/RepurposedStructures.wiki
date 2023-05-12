@@ -1,6 +1,3 @@
-
-## **🏠 HOW CAN I CONFIGURE THIS MOD? 🏠**
-
 <details>
 <summary><b>
 
