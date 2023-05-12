@@ -52,7 +52,7 @@ See the **Tips and Tricks section** farther down for how to edit the structures 
 
 </b></summary><blockquote>
 
-* Swapping blocks for structures:
+* **Swapping blocks for structures:**
 
   * To swap blocks in structures easily, I would recommend editing the Processor List files for the structures as these files runs for every block in a structure and can switch out blocks for another. You can find the list of processor files to edit here: https://github.com/TelepathicGrunt/RepurposedStructures/tree/1.19.0-Forge/src/main/resources/data/repurposed_structures/worldgen/processor_list
 
@@ -70,7 +70,7 @@ See the **Tips and Tricks section** farther down for how to edit the structures 
 
   * If you want to use other kinds of processors like ones from vanilla, check out this site that can help you format and use the processor correctly before adding it to the datapack. Be sure to change the green button to the MC version you are on. https://misode.github.io/worldgen/processor-list/
 
-* Changing design of structures:
+* **Changing design of structures:**
 
   * Changing design of structures can be tricky but doable. I would recommend both [Command Structures](https://www.curseforge.com/minecraft/mc-mods/commandstructures) and [Structure Void Toggle](https://www.curseforge.com/minecraft/mc-mods/structure-void-toggle) mod to help make editing structure pieces easier. With Command Structures mod, use the /spawnpieces command to spawn all the structure pieces you want in a grid. It will setup the Structure Blocks and preserve Structure Void for you. Structure Void Toggle mod's backtick key can be used to make Structure Void Block not have a hitbox so you can place and break blocks more easily.
 
@@ -80,7 +80,7 @@ See the **Tips and Tricks section** farther down for how to edit the structures 
 
   * Structure Void block is used to mark a location of a structure piece where it should not replace terrain or exiting blocks in the world when it spawns the structure. This means that ideally, you'll want to place Structure Void around the outside of a building while leaving Air inside the building. This makes the building mesh better with the surrounding terrain while preventing terrain from being placed inside the building.
 
-* Injecting new pieces into structures automatically:
+* **Injecting new pieces into structures automatically:**
 
   * If you are looking to add new buildings to my villages and other structures, you'll want to check out this video! Repurposed Structures added a pool_additions feature for datapacks to merge pool files together that is used for jigsaw structure generation. The video is an 18 minute tutorial and should help walk you through creating a building, saving it, and adding it to RS's structures with a datapack! https://youtu.be/kzRQrQqlYjw
 
