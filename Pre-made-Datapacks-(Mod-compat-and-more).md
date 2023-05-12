@@ -44,3 +44,4 @@
 
 **NOTE:** Do not unzip and try to merge these datapack files together into one massive datapack! Just put them into your datapack folder separately. They rely on the pool_additions folder which adds their pieces to my structure's collection of pieces to spawn. Merging them may overwrite one datapack's pool_addition file which will cause that datapack's pieces to not spawn in my structures.
 
+If you are looking to make your own mod-compat datapack with Repurposed Structures, grab one of the existing RS mod-compat datapacks and then head on over [to the compat datapack wiki page](https://github.com/TelepathicGrunt/RepurposedStructures/wiki/How-to-configure-this-mod) to get all of RS's files and more info on how to configure and modify the mod! 
