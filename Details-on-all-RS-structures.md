@@ -6,7 +6,11 @@ If you are given the Luck status effect from another mod or datapack, you can so
 &nbsp;&nbsp;&nbsp;&nbsp;If you have trouble finding one of these structures, just start typing *`/locate repur`* into the chat and you should see my structures pop up! For example, typing *`/locate repurposed_structures:stronghold_nether`* will find the closest RS's Nether Stronghold to your location in the Nether dimension. All structures can be found easily from anywhere!
 
 <details>
-<summary><b>Village Variants</b></summary><blockquote>
+<summary><b>
+
+### Village Variants
+
+</b></summary><blockquote>
 
 **Note: Some village houses will have custom loot to match their biome better but nothing too crazy for balance reasons. The Nether based villages are full of fully armored Piglins and have fully unique chest loot.**
 
@@ -37,9 +41,12 @@ If you are given the Luck status effect from another mod or datapack, you can so
 - Warped Village
 </blockquote></details>
 
-
 <details>
-<summary><b>Dungeons</b></summary><blockquote>
+<summary><b>
+
+### Dungeon Variants
+
+</b></summary><blockquote>
 
 <details>
 <summary><b>Badlands Dungeons spawner's mob rates</b></summary><blockquote>
@@ -248,9 +255,12 @@ If you are given the Luck status effect from another mod or datapack, you can so
 </blockquote></details>
 </blockquote></details>
 
-
 <details>
-<summary><b>Mineshafts</b></summary><blockquote>
+<summary><b>
+
+### Mineshaft Variants
+
+</b></summary><blockquote>
 
 **All other Mineshafts has Cave Spider Spawner unless otherwise specified. And chest loot is specifically tailored to every Mineshaft with some having very unique loot and others having loot that's barely different.**
 
@@ -285,9 +295,12 @@ If you are given the Luck status effect from another mod or datapack, you can so
 - End Mineshafts (has Endermite Spawners) and will also naturally spawn Endermites over time)
 </blockquote></details>
 
-
 <details>
-<summary><b>Mansions</b></summary><blockquote>
+<summary><b>
+
+### Mansions
+
+</b></summary><blockquote>
 
 **Chest loot is using a barely modified Woodland Mansion chest loot with most changes being the food. Mansion spawnrates are set to be very rare by default as to not clutter your world. This can be changed by datapack**
 
@@ -312,9 +325,12 @@ If you are given the Luck status effect from another mod or datapack, you can so
 - Snowy Mansion
 </blockquote></details>
 
-
 <details>
-<summary><b>Monument Variants</b></summary><blockquote>
+<summary><b>
+
+### Monument Variants
+
+</b></summary><blockquote>
 
 **All contains chests of loot fit for the monument's theme. Overworld monuments have a hidden Sponge room still.**
 
@@ -329,9 +345,12 @@ If you are given the Luck status effect from another mod or datapack, you can so
 - Nether Monument (Spawns Wither Skeletons, Magma Cubes, and super rarely Ghasts over time)
 </blockquote></details>
 
-
 <details>
-<summary><b>Ancient City Variants</b></summary><blockquote>
+<summary><b>
+
+### Ancient City Variants
+
+</b></summary><blockquote>
 
 **These Ancient City variants spawn many dangerous mobs over time making head-on fighting a futile effort. Start running!**
 
@@ -344,9 +363,14 @@ If you are given the Luck status effect from another mod or datapack, you can so
 - End Ancient City (Spawns Phantoms and Endermites over time. Has active End Gateway Portal)
 </blockquote></details>
 
-
 <details>
-<summary><b>Nether City (Nether themed End City without the ship)</b></summary><blockquote>
+<summary><b>
+
+### Nether City
+
+</b></summary><blockquote>
+
+- Nether themed End City without the ship
 
 - Will spawn Blazes often and Wither Skeletons very rarely inside the city over time
 
@@ -357,9 +381,14 @@ If you are given the Luck status effect from another mod or datapack, you can so
 - Chest loot is highly Netherite based to reflect the danger of the city
 </blockquote></details>
 
-
 <details>
-<summary><b>Overworld City (Overworld themed End City without the ship)</b></summary><blockquote>
+<summary><b>
+
+### Overworld City
+
+</b></summary><blockquote>
+
+- Overworld themed End City without the ship
 
 - Is basically a massive and super rare village full of Villagers!
 
@@ -368,9 +397,12 @@ If you are given the Luck status effect from another mod or datapack, you can so
 - Chest loot is a blend of nearly all vanilla village loot tables with each chest full of stuff
 </blockquote></details>
 
-
 <details>
-<summary><b>Bastions</b></summary><blockquote>
+<summary><b>
+
+### Bastions
+
+</b></summary><blockquote>
 
 <details>
 <summary><b>Underground Bastions</b></summary><blockquote>
@@ -385,9 +417,12 @@ If you are given the Luck status effect from another mod or datapack, you can so
 </blockquote></details>
 </blockquote></details>
 
-
 <details>
-<summary><b>Ruins</b></summary><blockquote>
+<summary><b>
+
+### Ruins
+
+</b></summary><blockquote>
 
 <details>
 <summary><b>Warm Land Ruins</b></summary><blockquote>
@@ -422,9 +457,12 @@ If you are given the Luck status effect from another mod or datapack, you can so
 </blockquote></details>
 </blockquote></details>
 
-
 <details>
-<summary><b>Jungle Fortress</b></summary><blockquote>
+<summary><b>
+
+### Jungle Fortress
+
+</b></summary><blockquote>
 
 - Can naturally spawn Wither Skeletons over time but it is extremely rare
 
@@ -433,16 +471,22 @@ If you are given the Luck status effect from another mod or datapack, you can so
 - Will have 2 Silverfish Mob Spawners as well as random blocks sometimes being infested already
 </blockquote></details>
 
-
 <details>
-<summary><b>End Ruined Portals</b></summary><blockquote>
+<summary><b>
+
+### End Ruined Portals
+
+</b></summary><blockquote>
 
 - Chest Loot is heavily high-leveled gold based. May also contain maps or End City maps.
 </blockquote></details>
 
-
 <details>
-<summary><b>Outposts&nbsp;</b></summary><blockquote>
+<summary><b>
+
+### Outpost Variants
+
+</b></summary><blockquote>
 
 <details>
 <summary><b>All Overworld Outposts</b></summary><blockquote>
@@ -511,9 +555,12 @@ If you are given the Luck status effect from another mod or datapack, you can so
 </blockquote></details>
 </blockquote></details>
 
-
 <details>
-<summary><b>Temples</b></summary><blockquote>
+<summary><b>
+
+### Temple Variants
+
+</b></summary><blockquote>
 
 <details>
 <summary><b>Nether Wasteland Temple</b></summary><blockquote>
@@ -580,9 +627,12 @@ If you are given the Luck status effect from another mod or datapack, you can so
 </blockquote></details>
 </blockquote></details>
 
-
 <details>
-<summary><b>Pyramids</b></summary><blockquote>
+<summary><b>
+
+### Pyramid Variants
+
+</b></summary><blockquote>
 
 <details>
 <summary><b>Nether Pyramid</b></summary><blockquote>
@@ -651,9 +701,12 @@ If you are given the Luck status effect from another mod or datapack, you can so
 </blockquote></details>
 </blockquote></details>
 
-
 <details>
-<summary><b>Shipwrecks</b></summary><blockquote>
+<summary><b>
+
+### Shipwreck Variants
+
+</b></summary><blockquote>
 
 <details>
 <summary><b>End Shipwreck</b></summary><blockquote>
@@ -686,9 +739,12 @@ If you are given the Luck status effect from another mod or datapack, you can so
 </blockquote></details>
 </blockquote></details>
 
-
 <details>
-<summary><b>Strongholds</b></summary><blockquote>
+<summary><b>
+
+### Stronghold Variants
+
+</b></summary><blockquote>
 
 <details>
 <summary><b>Nether Stronghold</b></summary><blockquote>
@@ -727,9 +783,12 @@ If you are given the Luck status effect from another mod or datapack, you can so
 </blockquote></details>
 </blockquote></details>
 
-
 <details>
-<summary><b>Witch Huts</b></summary><blockquote>
+<summary><b>
+
+### Witch Hut variants
+
+</b></summary><blockquote>
 
 **Will spawn Witches and Cats over time like vanilla Witch Huts.**
 
@@ -748,9 +807,12 @@ If you are given the Luck status effect from another mod or datapack, you can so
 - Mangrove Witch Hut
 </blockquote></details>
 
-
 <details>
-<summary><b>Igloos</b></summary><blockquote>
+<summary><b>
+
+### Igloo Variants
+
+</b></summary><blockquote>
 
 <details>
 <summary><b>Grass Igloo</b></summary><blockquote>
@@ -781,9 +843,12 @@ The basement has Enchanted Shears, Mooshroom, and a Cow.
 </blockquote></details>
 </blockquote></details>
 
-
 <details>
-<summary><b>Wells</b></summary><blockquote>
+<summary><b>
+
+### Well Variants
+
+</b></summary><blockquote>
 
 <details>
 <summary><b>Badlands Wells</b></summary><blockquote>
