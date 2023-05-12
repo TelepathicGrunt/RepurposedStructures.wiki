@@ -420,7 +420,7 @@ If you are given the Luck status effect from another mod or datapack, you can so
 <details>
 <summary><b>
 
-### Ruins
+### Ruins Variants
 
 </b></summary><blockquote>
 
@@ -786,7 +786,7 @@ If you are given the Luck status effect from another mod or datapack, you can so
 <details>
 <summary><b>
 
-### Witch Hut variants
+### Witch Hut Variants
 
 </b></summary><blockquote>
 
