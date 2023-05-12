@@ -17,15 +17,6 @@
   - Search link for most compat datapacks: **<a style="color: #3366ff;" href="https://www.curseforge.com/minecraft/texture-packs/search?search=Repurposed+Structures&amp;filter-sort=2">https://www.curseforge.com/minecraft/texture-packs/search?search=Repurposed+Structures&amp;filter-sort=2</a>**
 
 
-- **<a style="color: #3366ff;" href="https://www.curseforge.com/minecraft/customization/farlanders-spawn-in-warped-villages">Farlanders Spawn in Warped Villages pack!</a>** (1.16.2 to 1.16.5 only)
-
-  - Snorps made a datapack to spawn Farlander's mobs in Repurposed Structures's Warped Villages! Check it out!
-
-  - Download link: **<a style="color: #3366ff;" href="https://www.curseforge.com/minecraft/customization/farlanders-spawn-in-warped-villages">https://www.curseforge.com/minecraft/customization/farlanders-spawn-in-warped-villages</a>**
-
-  - Farlander Mod: **<a style="color: #3366ff;" href="https://www.curseforge.com/minecraft/mc-mods/farlanders">https://www.curseforge.com/minecraft/mc-mods/farlanders</a>**
-
-
 - **<a style="color: #3366ff;" href="https://github.com/TelepathicGrunt/RepurposedStructures/releases/tag/3.0.0">Disabled Advancement pack!</a>**
 
   - Add this datapack to the world's datapack folder to make Repurposed Structures's advancements never trigger ever! No popup. Nothing in Advancement screen. Use this if you want no more advancements at all.
@@ -40,11 +31,15 @@
   - Download link: **<a style="color: #3366ff;" href="https://github.com/TelepathicGrunt/RepurposedStructures/releases/tag/2.0.0">Repurposed_Structures-Vanilla_Loottables</a>**
 
 
-- **<a style="color: #3366ff;" href="https://github.com/TelepathicGrunt/RepurposedStructures/releases/tag/4.0.0">Translation Resourcepack!</a>**
+- **<a style="color: #3366ff;" href="https://www.curseforge.com/minecraft/customization/farlanders-spawn-in-warped-villages">Farlanders Spawn in Warped Villages pack!</a>** (1.16.2 to 1.16.5 only)
 
-  - For clients without this mod on and is connecting to a server that does have Repurposed Structures on, the clients can put on this datapack as a resourcepack (the .zip file). This allows the clients to switch to other languages that comes with the resourcepack such as Spanish or Simplified Chinese. The config datapack has lang files inside so by deleting the data folder from inside the datapack, it is now just a resourcepack you can use!
+  - Snorps made a datapack to spawn Farlander's mobs in Repurposed Structures's Warped Villages! Check it out!
 
-  - Download link: **<a style="color: #3366ff;" href="https://github.com/TelepathicGrunt/RepurposedStructures/releases/tag/4.0.0">Repurposed_Structures-Translation_Resourcepack</a>**
+  - Download link: **<a style="color: #3366ff;" href="https://www.curseforge.com/minecraft/customization/farlanders-spawn-in-warped-villages">https://www.curseforge.com/minecraft/customization/farlanders-spawn-in-warped-villages</a>**
+
+  - Farlander Mod: **<a style="color: #3366ff;" href="https://www.curseforge.com/minecraft/mc-mods/farlanders">https://www.curseforge.com/minecraft/mc-mods/farlanders</a>**
+
+
 </blockquote></details>
 
 **NOTE:** Do not unzip and try to merge these datapack files together into one massive datapack! Just put them into your datapack folder separately. They rely on the pool_additions folder which adds their pieces to my structure's collection of pieces to spawn. Merging them may overwrite one datapack's pool_addition file which will cause that datapack's pieces to not spawn in my structures.
