@@ -17,7 +17,7 @@
   - Search link for most compat datapacks: **<a style="color: #3366ff;" href="https://www.curseforge.com/minecraft/texture-packs/search?search=Repurposed+Structures&amp;filter-sort=2">https://www.curseforge.com/minecraft/texture-packs/search?search=Repurposed+Structures&amp;filter-sort=2</a>**
 
 
-- **<a style="color: #3366ff;" href="https://modrinth.com/datapack/repurposed-structures-quark+-compat">Farlanders Spawn in Warped Villages pack!</a>**
+- **<a style="color: #3366ff;" href="https://modrinth.com/datapack/repurposed-structures-quark+-compat">Repurposed Structures + Quark Compatibility pack!</a>**
 
   - badooga made a datapack that makes several Repurposed Structures's structures now uses Quark's blocks instead! Check it out!
 
