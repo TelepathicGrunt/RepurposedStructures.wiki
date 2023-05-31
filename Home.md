@@ -93,7 +93,7 @@ Be sure to check the sidebar for more info such as how to configure this mod or 
   
 - **Q: Does this mod work with <a style="color: #3366ff;" href="https://www.curseforge.com/minecraft/mc-mods/yungs-better-strongholds">YUNG's Better Strongholds</a>, <a style="color: #3366ff;" href="https://www.curseforge.com/minecraft/mc-mods/yungs-better-mineshafts-forge">YUNG's Better Mineshafts</a>, and other Yungs mods mod?**
 
-  - A: Yes all of Yung's mods will work with Repurposed Structures. Both mod's structures will continue to spawn. Note: RS&rsquo;s structures will remain the same and will not be in the same style as yung&rsquo;s structures unless you put on special datapacks. See the Datapack section further down for changing RS's strongholds, dungeons, and other structures to be in the style of Yung's structures! (Mineshafts does not have a datapack because Yung's Better Mineshafts already have biome variants)
+  - A: Yes all of Yung's mods will work with Repurposed Structures. Both mod's structures will continue to spawn. Note: RS&rsquo;s structures will remain the same and will not be in the same style as yung&rsquo;s structures unless you put on special datapacks. See the Pre-Datapack section for changing RS's strongholds, dungeons, and other structures to be in the style of Yung's structures! (Mineshafts does not have a datapack because Yung's Better Mineshafts already have biome variants)
   
 - **Q: Does this mod conflict with ___ mod?**
 
