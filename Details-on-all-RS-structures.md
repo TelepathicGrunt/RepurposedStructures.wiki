@@ -356,7 +356,7 @@ If you are given the Luck status effect from another mod or datapack, you can so
 
 **Variants:**
 
-- Ocean Ancient City (Spawns Drowned over time. This is probably the most dangerous Ancient City variant)
+- Ocean Ancient City (Spawns Drowned over time and has Suspicious Sand and Gravel. This is probably the most dangerous Ancient City variant)
 
 - Nether Ancient City (Spawns Ghasts and Wither Skeletons over time. Has active Nether Portal)
 
@@ -430,24 +430,32 @@ If you are given the Luck status effect from another mod or datapack, you can so
 - May contain maps to Underground Bastions
 
 - High amounts of Wheat surrounding the ruins
+
+- Has Suspicious Gravel scattered about
 </blockquote></details>
 
 <details>
 <summary><b>Hot Land Ruins</b></summary><blockquote>
 
 - May contain maps to Underground Bastions
+
+- Has Suspicious Sand scattered about
 </blockquote></details>
 
 <details>
 <summary><b>Cold Land Ruins</b></summary><blockquote>
 
 - May contain maps to Underground Bastions
+
+- Has Suspicious Gravel scattered about
 </blockquote></details>
 
 <details>
 <summary><b>Icy Land Ruins</b></summary><blockquote>
 
 - May contain maps to Underground Bastions
+
+- Has Suspicious Gravel scattered about
 </blockquote></details>
 
 <details>
@@ -680,6 +688,8 @@ If you are given the Luck status effect from another mod or datapack, you can so
 <summary><b>Jungle Pyramid</b></summary><blockquote>
 
 - Has a high amount of Silverfish infested blocks
+
+- Has Suspicious Gravel scattered about and a hidden room
 </blockquote></details>
 
 <details>
@@ -864,6 +874,8 @@ The basement has Enchanted Shears, Mooshroom, and a Cow.
 - 1% chance of having a Bell
 
 - Each of the 5 blocks inside has a 30% chance of being an Iron Ore
+
+- Has Suspicious Gravel scattered about
 </blockquote></details>
 
 <details>
@@ -872,6 +884,8 @@ The basement has Enchanted Shears, Mooshroom, and a Cow.
 - 1% chance of having a Bell
 
 - Each of the 5 blocks inside has a 12% chance of being an Emerald Ore
+
+- Has Suspicious Gravel scattered about
 </blockquote></details>
 
 <details>
@@ -880,6 +894,8 @@ The basement has Enchanted Shears, Mooshroom, and a Cow.
 - 1% chance of having a Bell
 
 - Each of the 5 blocks inside has a 30% chance of being a Lapis Ore
+
+- Has Suspicious Gravel scattered about
 </blockquote></details>
 
 <details>
@@ -888,6 +904,8 @@ The basement has Enchanted Shears, Mooshroom, and a Cow.
 - 1% chance of having a Bell
 
 - Each of the 5 blocks inside has a 8% chance of being a Chiseled Quartz block and a 50% chance of being a Quartz Ore
+
+- Has Suspicious Gravel scattered about
 </blockquote></details>
 
 <details>
@@ -896,6 +914,8 @@ The basement has Enchanted Shears, Mooshroom, and a Cow.
 - 1% chance of having a Bell
 
 - Each of the 5 blocks inside has a 30% chance of being a Redstone Ore or Iron Ore
+
+- Has Suspicious Gravel scattered about
 </blockquote></details>
 </blockquote></details>
 </blockquote></details>
