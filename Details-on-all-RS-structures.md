@@ -18,7 +18,11 @@ If you are given the Luck status effect from another mod or datapack, you can so
 
 - Badlands Village
 
+- Bamboo Village
+
 - Birch Village
+
+- Cherry Village
 
 - Dark Forest Village
 
@@ -894,6 +898,16 @@ The basement has Enchanted Shears, Mooshroom, and a Cow.
 - 1% chance of having a Bell
 
 - Each of the 5 blocks inside has a 30% chance of being a Lapis Ore
+
+- Has Suspicious Gravel scattered about
+</blockquote></details>
+
+<details>
+<summary><b>Cherry Well</b></summary><blockquote>
+
+- 1% chance of having a Bell
+
+- Each of the 5 blocks inside has a 3% chance of being Iron ore, Emerald Ore, or Copper Ore
 
 - Has Suspicious Gravel scattered about
 </blockquote></details>
