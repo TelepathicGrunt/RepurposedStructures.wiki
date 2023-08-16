@@ -45,7 +45,7 @@ Be sure to check the sidebar for more info such as how to configure this mod or 
 
 - 3 new kinds of Ancient Cities!
 
-- 12 new variants of Villages
+- 14 new variants of Villages
 
 - 18 new Temples variants
 
@@ -73,7 +73,7 @@ Be sure to check the sidebar for more info such as how to configure this mod or 
 
 - An Underground Bastion in Overworld
 
-- 6 new Desert Well variations were made for other biomes
+- 7 new Desert Well variations were made for other biomes
 </blockquote></details>
 
 <details>
