@@ -483,6 +483,8 @@ If you are given the Luck status effect from another mod or datapack, you can so
 - Will have 2 Silverfish Mob Spawners as well as random blocks sometimes being infested already
 </blockquote></details>
 
+- (1.20.1 or newer) Archeology Suspicious Gravel blocks can be found uncommonly throughout fortress for extra loot!
+
 <details>
 <summary><b>
 
