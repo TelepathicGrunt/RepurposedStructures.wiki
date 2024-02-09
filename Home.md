@@ -39,7 +39,7 @@ Be sure to check the sidebar for more info such as how to configure this mod or 
 
 - 12 Dungeons variants
 
-- 14 new Mineshaft types
+- 16 new Mineshaft types
 
 - 4 new types of Monuments!
 
@@ -51,7 +51,7 @@ Be sure to check the sidebar for more info such as how to configure this mod or 
 
 - 4 new biome variants of Igloos
 
-- 14 new Pillager Outposts
+- 18 new Pillager Outposts
 
 - 4 new types of Shipwrecks
 
