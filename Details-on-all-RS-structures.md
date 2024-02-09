@@ -266,7 +266,7 @@ If you are given the Luck status effect from another mod or datapack, you can so
 
 </b></summary><blockquote>
 
-**All other Mineshafts has Cave Spider Spawner unless otherwise specified. And chest loot is specifically tailored to every Mineshaft with some having very unique loot and others having loot that's barely different.**
+**All Mineshafts has Cave Spider Spawner by default unless otherwise specified below. And chest loot is specifically tailored to every Mineshaft with some having very unique loot and others having loot that's barely different.**
 
 **Variants:**
 
@@ -295,6 +295,10 @@ If you are given the Luck status effect from another mod or datapack, you can so
 - Warped Mineshafts (has Blaze Spawners)
 
 - Crimson Mineshafts (has Blaze Spawners)
+
+- Basalt Mineshafts (has Blaze Spawners)
+
+- Soul Mineshafts (has Blaze Spawners)
 
 - End Mineshafts (has Endermite Spawners) and will also naturally spawn Endermites over time)
 </blockquote></details>
@@ -509,7 +513,7 @@ If you are given the Luck status effect from another mod or datapack, you can so
 
 **Some of the "aged" version of the Outpost towers are more unique in their decay or aged looks. Kind of based on how Vanilla Outpost tower can be "overgrown" with Mossy Cobblestone.**
 
-**Overworld Variants:**
+- Badlands Outposts
 
 - Birch Outposts 
 
@@ -519,9 +523,9 @@ If you are given the Luck status effect from another mod or datapack, you can so
 
 - Giant Tree Taiga Outposts 
 
-- Stone Outposts
+- Savanna Outposts
 
-- Badlands Outposts
+- Stone Outposts
 
 - Taiga Outposts
 
@@ -532,6 +536,8 @@ If you are given the Luck status effect from another mod or datapack, you can so
 - Snowy Outposts (can have trapped Snow Golems as well)
 
 - Mangrove Outposts (can have trapped Slime mob as well)
+
+- Ocean Outposts (Spawns Pufferfish over time instead of Pillagers)
 </blockquote></details>
 
 <details>
@@ -545,28 +551,22 @@ If you are given the Luck status effect from another mod or datapack, you can so
 </blockquote></details>
 
 <details>
-<summary><b>Nether Brick Outpost</b></summary><blockquote>
+<summary><b>All Nether Outposts</b></summary><blockquote>
 
-- Can naturally spawn Piglins over time
+**These Outposts will spawn Piglins naturally over time and their chests loot is heavily combat based with gold gear.**
 
-- Chests loot is heavily combat based with gold gear
+- Nether Brick Outpost
+
+- Warped Outpost
+
+- Crimson Outpost
+
+- Basalt Outpost
+
+- Warped Outpost
+
 </blockquote></details>
 
-<details>
-<summary><b>Warped Outpost</b></summary><blockquote>
-
-- Can naturally spawn Piglins over time
-
-- Chests loot is heavily combat based with gold gear
-</blockquote></details>
-
-<details>
-<summary><b>Crimson Outpost</b></summary><blockquote>
-
-- Can naturally spawn Piglins over time
-
-- Chests loot is heavily combat based with gold gear
-</blockquote></details>
 </blockquote></details>
 
 <details>
