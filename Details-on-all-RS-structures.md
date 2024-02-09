@@ -300,7 +300,7 @@ If you are given the Luck status effect from another mod or datapack, you can so
 
 - Soul Mineshafts (has Blaze Spawners)
 
-- End Mineshafts (has Endermite Spawners) and will also naturally spawn Endermites over time)
+- End Mineshafts (has Endermite Spawners and will also naturally spawn Endermites over time)
 </blockquote></details>
 
 <details>
