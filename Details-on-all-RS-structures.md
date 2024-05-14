@@ -6,11 +6,11 @@ If you are given the Luck status effect from another mod or datapack, you can so
 &nbsp;&nbsp;&nbsp;&nbsp;If you have trouble finding one of these structures, just start typing *`/locate repur`* into the chat and you should see my structures pop up! For example, typing *`/locate repurposed_structures:stronghold_nether`* will find the closest RS's Nether Stronghold to your location in the Nether dimension. All structures can be found easily from anywhere!
 
 <details>
-<summary><b>
+<summary>
 
 ### Village Variants
 
-</b></summary><blockquote>
+</summary><blockquote>
 
 **Note: Some village houses will have custom loot to match their biome better but nothing too crazy for balance reasons. The Nether based villages are full of fully armored Piglins and have fully unique chest loot.**
 
@@ -46,11 +46,11 @@ If you are given the Luck status effect from another mod or datapack, you can so
 </blockquote></details>
 
 <details>
-<summary><b>
+<summary>
 
 ### Dungeon Variants
 
-</b></summary><blockquote>
+</summary><blockquote>
 
 <details>
 <summary><b>Badlands Dungeons spawner's mob rates</b></summary><blockquote>
@@ -260,11 +260,11 @@ If you are given the Luck status effect from another mod or datapack, you can so
 </blockquote></details>
 
 <details>
-<summary><b>
+<summary>
 
 ### Mineshaft Variants
 
-</b></summary><blockquote>
+</summary><blockquote>
 
 **All Mineshafts has Cave Spider Spawner by default unless otherwise specified below. And chest loot is specifically tailored to every Mineshaft with some having very unique loot and others having loot that's barely different.**
 
@@ -304,11 +304,11 @@ If you are given the Luck status effect from another mod or datapack, you can so
 </blockquote></details>
 
 <details>
-<summary><b>
+<summary>
 
 ### Mansion Variants
 
-</b></summary><blockquote>
+</summary><blockquote>
 
 **Chest loot is using a barely modified Woodland Mansion chest loot with most changes being the food. Mansion spawnrates are set to be very rare by default as to not clutter your world. This can be changed by datapack**
 
@@ -334,11 +334,11 @@ If you are given the Luck status effect from another mod or datapack, you can so
 </blockquote></details>
 
 <details>
-<summary><b>
+<summary>
 
 ### Monument Variants
 
-</b></summary><blockquote>
+</summary><blockquote>
 
 **All contains chests of loot fit for the monument's theme. Overworld monuments have a hidden Sponge room still.**
 
@@ -354,11 +354,11 @@ If you are given the Luck status effect from another mod or datapack, you can so
 </blockquote></details>
 
 <details>
-<summary><b>
+<summary>
 
 ### Ancient City Variants
 
-</b></summary><blockquote>
+</summary><blockquote>
 
 **These Ancient City variants spawn many dangerous mobs over time making head-on fighting a futile effort. Start running!**
 
@@ -372,11 +372,11 @@ If you are given the Luck status effect from another mod or datapack, you can so
 </blockquote></details>
 
 <details>
-<summary><b>
+<summary>
 
 ### Nether City
 
-</b></summary><blockquote>
+</summary><blockquote>
 
 - Nether themed End City without the ship
 
@@ -390,11 +390,11 @@ If you are given the Luck status effect from another mod or datapack, you can so
 </blockquote></details>
 
 <details>
-<summary><b>
+<summary>
 
 ### Overworld City
 
-</b></summary><blockquote>
+</summary><blockquote>
 
 - Overworld themed End City without the ship
 
@@ -406,11 +406,11 @@ If you are given the Luck status effect from another mod or datapack, you can so
 </blockquote></details>
 
 <details>
-<summary><b>
+<summary>
 
 ### Bastions
 
-</b></summary><blockquote>
+</summary><blockquote>
 
 <details>
 <summary><b>Underground Bastions</b></summary><blockquote>
@@ -426,11 +426,11 @@ If you are given the Luck status effect from another mod or datapack, you can so
 </blockquote></details>
 
 <details>
-<summary><b>
+<summary>
 
 ### Ruins Variants
 
-</b></summary><blockquote>
+</summary><blockquote>
 
 <details>
 <summary><b>Warm Land Ruins</b></summary><blockquote>
@@ -474,11 +474,11 @@ If you are given the Luck status effect from another mod or datapack, you can so
 </blockquote></details>
 
 <details>
-<summary><b>
+<summary>
 
 ### Jungle Fortress
 
-</b></summary><blockquote>
+</summary><blockquote>
 
 - Can naturally spawn Wither Skeletons over time but it is extremely rare
 
@@ -490,21 +490,21 @@ If you are given the Luck status effect from another mod or datapack, you can so
 - (1.20.1 or newer) Archeology Suspicious Gravel blocks can be found uncommonly throughout fortress for extra loot!
 
 <details>
-<summary><b>
+<summary>
 
 ### End Ruined Portals
 
-</b></summary><blockquote>
+</summary><blockquote>
 
 - Chest Loot is heavily high-leveled gold based. May also contain maps or End City maps.
 </blockquote></details>
 
 <details>
-<summary><b>
+<summary>
 
 ### Outpost Variants
 
-</b></summary><blockquote>
+</summary><blockquote>
 
 <details>
 <summary><b>All Overworld Outposts</b></summary><blockquote>
@@ -570,11 +570,11 @@ If you are given the Luck status effect from another mod or datapack, you can so
 </blockquote></details>
 
 <details>
-<summary><b>
+<summary>
 
 ### Temple Variants
 
-</b></summary><blockquote>
+</summary><blockquote>
 
 <details>
 <summary><b>Nether Wasteland Temple</b></summary><blockquote>
@@ -642,11 +642,11 @@ If you are given the Luck status effect from another mod or datapack, you can so
 </blockquote></details>
 
 <details>
-<summary><b>
+<summary>
 
 ### Pyramid Variants
 
-</b></summary><blockquote>
+</summary><blockquote>
 
 <details>
 <summary><b>Nether Pyramid</b></summary><blockquote>
@@ -718,11 +718,11 @@ If you are given the Luck status effect from another mod or datapack, you can so
 </blockquote></details>
 
 <details>
-<summary><b>
+<summary>
 
 ### Shipwreck Variants
 
-</b></summary><blockquote>
+</summary><blockquote>
 
 <details>
 <summary><b>End Shipwreck</b></summary><blockquote>
@@ -756,11 +756,11 @@ If you are given the Luck status effect from another mod or datapack, you can so
 </blockquote></details>
 
 <details>
-<summary><b>
+<summary>
 
 ### Stronghold Variants
 
-</b></summary><blockquote>
+</summary><blockquote>
 
 <details>
 <summary><b>Nether Stronghold</b></summary><blockquote>
@@ -800,11 +800,11 @@ If you are given the Luck status effect from another mod or datapack, you can so
 </blockquote></details>
 
 <details>
-<summary><b>
+<summary>
 
 ### Witch Hut Variants
 
-</b></summary><blockquote>
+</summary><blockquote>
 
 **Will spawn Witches and Cats over time like vanilla Witch Huts.**
 
@@ -824,11 +824,11 @@ If you are given the Luck status effect from another mod or datapack, you can so
 </blockquote></details>
 
 <details>
-<summary><b>
+<summary>
 
 ### Igloo Variants
 
-</b></summary><blockquote>
+</summary><blockquote>
 
 <details>
 <summary><b>Grass Igloo</b></summary><blockquote>
@@ -860,11 +860,11 @@ The basement has Enchanted Shears, Mooshroom, and a Cow.
 </blockquote></details>
 
 <details>
-<summary><b>
+<summary>
 
 ### Well Variants
 
-</b></summary><blockquote>
+</summary><blockquote>
 
 <details>
 <summary><b>Badlands Wells</b></summary><blockquote>
