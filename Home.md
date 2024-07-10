@@ -132,9 +132,3 @@ Be sure to check the sidebar for more info such as how to configure this mod or 
 **[https://discord.gg/K8qRev3yKZ](https://discord.gg/K8qRev3yKZ)**
 
 <a href="https://discord.gg/K8qRev3yKZ"><img src="https://www.freepnglogos.com/uploads/discord-logo-png/concours-discord-cartes-voeux-fortnite-france-6.png" alt="Discord logo" width="112" height="112" /></a>
-
-**My Patreon page if you wish to help donate to support me!**
-
-**[https://www.patreon.com/telepathicgrunt](https://www.patreon.com/telepathicgrunt)**
-
-<img src="https://imgur.com/c5iRk6s" alt="" /><a href="https://www.patreon.com/telepathicgrunt"><img src="https://i.imgur.com/c5iRk6s.png" alt="Patron page for TelepathicGrunt" width="112" height="112" /></a>
