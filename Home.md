@@ -91,7 +91,7 @@ Be sure to check the sidebar for more info such as how to configure this mod or 
 
 - **Q: How do I turn off RS structures in 1.18.2 or newer MC?**
 
-  - A: 1.18.2 did a lot of changes and as a result, all of RS's structures are now in datapack form. <span style="color: #3366ff;"><a style="color: #3366ff;" href="https://github.com/TelepathicGrunt/RepurposedStructures/wiki/How-to-configure-this-mod">Click here for more info and leads you to the config datapack</a></span> that lets you turn off structures or changing spawnrates. Don't be afraid to ask me questions if you get stuck!</p>
+  - A: 1.18.2 did a lot of changes and as a result, all of RS's structures are now in datapack form. <span style="color: #3366ff;"><a style="color: #3366ff;" href="https://github.com/TelepathicGrunt/RepurposedStructures/releases/tag/4.0.0">Click here for more info and leads you to the config datapack</a></span> that lets you turn off structures or changing spawnrates. Don't be afraid to ask me questions if you get stuck!</p>
   
 - **Q: Does this mod work with <a style="color: #3366ff;" href="https://www.curseforge.com/minecraft/mc-mods/yungs-better-strongholds">YUNG's Better Strongholds</a>, <a style="color: #3366ff;" href="https://www.curseforge.com/minecraft/mc-mods/yungs-better-mineshafts-forge">YUNG's Better Mineshafts</a>, and other Yungs mods mod?**
 
