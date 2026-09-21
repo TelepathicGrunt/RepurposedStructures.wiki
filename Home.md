@@ -39,29 +39,31 @@ Be sure to check the sidebar for more info such as how to configure this mod or 
 
 - 12 Dungeons variants
 
-- 16 new Mineshaft types
+- 18 new Mineshaft types
 
 - 4 new types of Monuments!
 
 - 3 new kinds of Ancient Cities!
 
-- 14 new variants of Villages
+- 16 new variants of Villages
 
 - 18 new Temples variants
 
 - 4 new biome variants of Igloos
 
-- 18 new Pillager Outposts
+- 19 new Pillager Outposts
 
 - 4 new types of Shipwrecks
 
-- 8 new Mansion types
+- 9 new Mansion types
 
-- 6 new Witch Huts types
+- 7 new Witch Huts types
 
 - 5 new kinds of Ruins! (4 on land. 1 in Nether)
 
 - An End themed Ruined Portal
+
+- 4 new Nether Abandoned Camps!
 
 - A Nether themed End City
 
