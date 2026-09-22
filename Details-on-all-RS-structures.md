@@ -12,7 +12,7 @@ If you are given the Luck status effect from another mod or datapack, you can so
 ### Abandoned Camps Variants
 
 </summary><blockquote>
-<details>
+
 **Contains maps that points to other vanilla Nether biomes.**
 
 **Variants:**
