@@ -10,7 +10,7 @@ Be sure to check the sidebar for more info such as how to configure this mod or 
 
 *   [Pre-made Datapacks wiki page](https://github.com/TelepathicGrunt/RepurposedStructures/wiki/Pre-made-Datapacks-(Mod-compat-and-more))
 
-*   [Structure Info wiki page](https://github.com/TelepathicGrunt/RepurposedStructures/wiki/Details-on-all-RS-structures)
+*   [All structures in this mod](https://github.com/TelepathicGrunt/RepurposedStructures/wiki/Details-on-all-RS-structures)
 
 <details>
 <summary>
@@ -26,56 +26,6 @@ Be sure to check the sidebar for more info such as how to configure this mod or 
 - **[https://modrinth.com/mod/repurposed-structures-forge](https://modrinth.com/mod/repurposed-structures-forge)**
 
 - **[https://modrinth.com/mod/repurposed-structures-fabric](https://modrinth.com/mod/repurposed-structures-fabric)**
-</blockquote></details>
-
-<details>
-<summary>
-
-### **Currently, this mod has:**
-
-</summary><blockquote>
-
-- A Jungle Fortresses!
-
-- 12 Dungeons variants
-
-- 18 new Mineshaft types
-
-- 4 new types of Monuments!
-
-- 3 new kinds of Ancient Cities!
-
-- 16 new variants of Villages
-
-- 18 new Temples variants
-
-- 4 new biome variants of Igloos
-
-- 19 new Pillager Outposts
-
-- 4 new types of Shipwrecks
-
-- 9 new Mansion types
-
-- 7 new Witch Huts types
-
-- 5 new kinds of Ruins! (4 on land. 1 in Nether)
-
-- An End themed Ruined Portal
-
-- 4 new Nether Abandoned Camps!
-
-- A Nether themed End City
-
-- An Overworld themed End City
-
-- A Nether Stronghold
-
-- An End Stronghold
-
-- An Underground Bastion in Overworld
-
-- 7 new Desert Well variations were made for other biomes
 </blockquote></details>
 
 <details>
