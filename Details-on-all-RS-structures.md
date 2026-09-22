@@ -6,6 +6,30 @@ If you are given the Luck status effect from another mod or datapack, you can so
 &nbsp;&nbsp;&nbsp;&nbsp;If you have trouble finding one of these structures, just start typing *`/locate repur`* into the chat and you should see my structures pop up! For example, typing *`/locate repurposed_structures:stronghold_nether`* will find the closest RS's Nether Stronghold to your location in the Nether dimension. All structures can be found easily from anywhere!
 
 <details>
+
+<summary>
+
+### Abandoned Camps Variants
+
+</summary><blockquote>
+<details>
+**Contains maps that points to other vanilla Nether biomes.**
+
+**Variants:**
+
+-  Basalt Abandoned Camp
+
+-  Crimson Abandoned Camp
+
+-  Nether Brick Abandoned Camp
+
+-  Soul Abandoned Camp
+
+-  Warped Abandoned Camp
+</blockquote></details>
+
+<details>
+
 <summary>
 
 ### Village Variants
@@ -949,28 +973,6 @@ The basement has Enchanted Shears, Mooshroom, and a Cow.
 - Each of the 5 blocks inside has a 8% chance of being a Chiseled Quartz block and a 50% chance of being a Quartz Ore
 
 - Has Suspicious Gravel scattered about
-</blockquote></details>
-</blockquote></details>
-
-<summary>
-
-### Abandoned Camps Variants
-
-</summary><blockquote>
-<details>
-**Contains maps that points to other vanilla Nether biomes.**
-
-**Variants:**
-
--  Basalt Abandoned Camp
-
--  Crimson Abandoned Camp
-
--  Nether Brick Abandoned Camp
-
--  Soul Abandoned Camp
-
--  Warped Abandoned Camp
 </blockquote></details>
 </blockquote></details>
 </blockquote></details>
