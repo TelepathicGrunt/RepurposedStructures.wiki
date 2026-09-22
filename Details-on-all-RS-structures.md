@@ -24,21 +24,25 @@ If you are given the Luck status effect from another mod or datapack, you can so
 
 - Cherry Village
 
+- Dappled Village
+
 - Dark Forest Village
 
-- Jungle Village
+- Giant Taiga Village
 
-- Swamp Village
+- Jungle Village
 
 - Mountains Village
 
 - Mushroom Village (Maps to Mushroom Village can be obtained from Wandering Traders)
 
-- Giant Taiga Village
-
 - Oak Village
 
 - Ocean Village
+
+- Pale Garden Village
+
+- Swamp Village
 
 - Crimson Village
 
@@ -83,6 +87,18 @@ If you are given the Luck status effect from another mod or datapack, you can so
 </blockquote></details>
 
 <details>
+<summary><b>Deep Dungeons spawner's mob rates (Deep Dungeon replaces Vanilla Dungeons below y = 0)</b></summary><blockquote>
+
+- 49% : Zombie
+
+- 25% : Spider
+
+- 25% : Skeleton
+
+- 1% : Creeper
+</blockquote></details>
+
+<details>
 <summary><b>Desert Dungeons spawner's mob rates</b></summary><blockquote>
 
 - 73% : Husk
@@ -94,18 +110,6 @@ If you are given the Luck status effect from another mod or datapack, you can so
 - 1% : Llama
 
 - 1% : Illusioner
-</blockquote></details>
-
-<details>
-<summary><b>Deep Dungeons spawner's mob rates (Deep Dungeon replaces Vanilla Dungeons below y = 0)</b></summary><blockquote>
-
-- 49% : Zombie
-
-- 25% : Spider
-
-- 25% : Skeleton
-
-- 1% : Creeper
 </blockquote></details>
 
 <details>
@@ -272,9 +276,17 @@ If you are given the Luck status effect from another mod or datapack, you can so
 
 - Birch Mineshafts
 
+- Dappled Mineshafts
+
+- Dark Forest Mineshafts
+
 - Desert Mineshafts
 
+- Icy Mineshafts (has Stray Spawners)
+
 - Jungle Mineshafts
+
+- Pale Garden Mineshafts
 
 - Savanna Mineshafts
 
@@ -283,10 +295,6 @@ If you are given the Luck status effect from another mod or datapack, you can so
 - Taiga Mineshafts
 
 - Swamp Mineshafts
-
-- Dark Forest Mineshafts
-
-- Icy Mineshafts (has Stray Spawners)
 
 - Ocean Mineshafts (has Drowned Spawners)
 
@@ -318,7 +326,9 @@ If you are given the Luck status effect from another mod or datapack, you can so
 
 - Birch Mansion
 
-- Taiga Mansion
+- Dappled Mansion
+
+- Desert Mansion
 
 - Jungle Mansion
 
@@ -328,9 +338,9 @@ If you are given the Luck status effect from another mod or datapack, you can so
 
 - Savanna Mansion
 
-- Desert Mansion
-
 - Snowy Mansion
+
+- Taiga Mansion
 </blockquote></details>
 
 <details>
@@ -517,27 +527,29 @@ If you are given the Luck status effect from another mod or datapack, you can so
 
 - Birch Outposts 
 
-- Desert Outposts 
+- Dappled Outposts 
 
-- Jungle Outposts 
+- Desert Outposts 
 
 - Giant Tree Taiga Outposts 
 
+- Icy Outposts
+
+- Jungle Outposts 
+
+- Mangrove Outposts (can have trapped Slime mob as well)
+
+- Oak Outposts
+
+- Ocean Outposts (Spawns Pufferfish over time instead of Pillagers)
+
 - Savanna Outposts
+
+- Snowy Outposts (can have trapped Snow Golems as well)
 
 - Stone Outposts
 
 - Taiga Outposts
-
-- Oak Outposts
-
-- Icy Outposts
-
-- Snowy Outposts (can have trapped Snow Golems as well)
-
-- Mangrove Outposts (can have trapped Slime mob as well)
-
-- Ocean Outposts (Spawns Pufferfish over time instead of Pillagers)
 </blockquote></details>
 
 <details>
@@ -661,33 +673,33 @@ If you are given the Luck status effect from another mod or datapack, you can so
 </blockquote></details>
 
 <details>
-<summary><b>Dark Forest Pyramid</b></summary><blockquote>
-
-- Has a trap that is primed to trigger during daytime
-</blockquote></details>
-
-<details>
 <summary><b>Badlands Pyramid</b></summary><blockquote>
 
 - Has two hidden Husk spawners
 </blockquote></details>
 
 <details>
-<summary><b>Icy Pyramid</b></summary><blockquote>
+<summary><b>Dark Forest Pyramid</b></summary><blockquote>
 
-- Made of lots of Ice! Might have some Blue Ice mixed in too.
-</blockquote></details>
-
-<details>
-<summary><b>Snowy Pyramid</b></summary><blockquote>
-
-- Has two hidden Stray spawners
+- Has a trap that is primed to trigger during daytime
 </blockquote></details>
 
 <details>
 <summary><b>Flower Forest Pyramid</b></summary><blockquote>
 
 - Has lots of bigger explosion radius Creepers
+</blockquote></details>
+
+<details>
+<summary><b>Giant Tree Taiga Pyramid</b></summary><blockquote>
+
+- Nothing too out of the ordinary...
+</blockquote></details>
+
+<details>
+<summary><b>Icy Pyramid</b></summary><blockquote>
+
+- Made of lots of Ice! Might have some Blue Ice mixed in too.
 </blockquote></details>
 
 <details>
@@ -699,22 +711,23 @@ If you are given the Luck status effect from another mod or datapack, you can so
 </blockquote></details>
 
 <details>
+<summary><b>Mushroom Pyramid</b></summary><blockquote>
+
+- Has no traps and much greater quantity of loot!
+</blockquote></details>
+
+<details>
 <summary><b>Ocean Pyramid</b></summary><blockquote>
 
 - Has 4 Drowned with Tridents. They have a small chance of dropping Trident or their Turtle Helmet
 </blockquote></details>
 
 <details>
-<summary><b>Giant Tree Taiga Pyramid</b></summary><blockquote>
+<summary><b>Snowy Pyramid</b></summary><blockquote>
 
-- Nothing too out of the ordinary...
+- Has two hidden Stray spawners
 </blockquote></details>
 
-<details>
-<summary><b>Mushroom Pyramid</b></summary><blockquote>
-
-- Has no traps and much greater quantity of loot!
-</blockquote></details>
 </blockquote></details>
 
 <details>
@@ -810,15 +823,19 @@ If you are given the Luck status effect from another mod or datapack, you can so
 
 **Variants:**
 
--  Oak Witch Hut
-
--  Taiga Witch Hut
-
 -  Birch Witch Hut
+
+-  Dappled Witch Hut
 
 -  Dark Forest Witch Hut
 
 -  Giant Tree Taiga Witch Hut
+
+-  Mangrove Witch Hut
+
+-  Oak Witch Hut
+
+-  Taiga Witch Hut
 
 - Mangrove Witch Hut
 </blockquote></details>
@@ -875,6 +892,16 @@ The basement has Enchanted Shears, Mooshroom, and a Cow.
 </blockquote></details>
 
 <details>
+<summary><b>Cherry Well</b></summary><blockquote>
+
+- 1% chance of having a Bell
+
+- Each of the 5 blocks inside has a 3% chance of being Iron ore, Emerald Ore, or Copper Ore
+
+- Has Suspicious Gravel scattered about
+</blockquote></details>
+
+<details>
 <summary><b>Forest Well</b></summary><blockquote>
 
 - 1% chance of having a Bell
@@ -895,21 +922,21 @@ The basement has Enchanted Shears, Mooshroom, and a Cow.
 </blockquote></details>
 
 <details>
-<summary><b>Snow Well</b></summary><blockquote>
+<summary><b>Mushroom Well</b></summary><blockquote>
 
 - 1% chance of having a Bell
 
-- Each of the 5 blocks inside has a 30% chance of being a Lapis Ore
+- Each of the 5 blocks inside has a 30% chance of being a Redstone Ore or Iron Ore
 
 - Has Suspicious Gravel scattered about
 </blockquote></details>
 
 <details>
-<summary><b>Cherry Well</b></summary><blockquote>
+<summary><b>Snow Well</b></summary><blockquote>
 
 - 1% chance of having a Bell
 
-- Each of the 5 blocks inside has a 3% chance of being Iron ore, Emerald Ore, or Copper Ore
+- Each of the 5 blocks inside has a 30% chance of being a Lapis Ore
 
 - Has Suspicious Gravel scattered about
 </blockquote></details>
@@ -923,15 +950,27 @@ The basement has Enchanted Shears, Mooshroom, and a Cow.
 
 - Has Suspicious Gravel scattered about
 </blockquote></details>
+</blockquote></details>
 
+<summary>
+
+### Abandoned Camps Variants
+
+</summary><blockquote>
 <details>
-<summary><b>Mushroom Well</b></summary><blockquote>
+**Contains maps that points to other vanilla Nether biomes.**
 
-- 1% chance of having a Bell
+**Variants:**
 
-- Each of the 5 blocks inside has a 30% chance of being a Redstone Ore or Iron Ore
+-  Basalt Abandoned Camp
 
-- Has Suspicious Gravel scattered about
+-  Crimson Abandoned Camp
+
+-  Nether Brick Abandoned Camp
+
+-  Soul Abandoned Camp
+
+-  Warped Abandoned Camp
 </blockquote></details>
 </blockquote></details>
 </blockquote></details>
